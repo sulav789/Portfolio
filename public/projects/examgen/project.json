@@ -1,0 +1,10 @@
+{
+  "title": "ExamGen",
+  "repoName": "ExamGen",
+  "tags": ["HTML", "CSS", "JavaScript", "Local Storage"],
+  "description": "NEBPrep exam preparation web platform for Grade 11 and 12 Science students in Nepal with past NEB questions, streaks, and bookmarks.",
+  "githubUrl": "https://github.com/sulav789/ExamGen",
+  "previewUrl": "https://nebprep.vercel.app/",
+  "image": "/projects/examgen/thumbnail.png",
+  "showcaseVideo": "/projects/examgen/placeholder.mp4"
+}

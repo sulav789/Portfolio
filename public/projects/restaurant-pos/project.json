@@ -1,0 +1,10 @@
+{
+  "title": "Restaurant POS",
+  "repoName": "Restaurant-POS-and-Management-System",
+  "featured": true,
+  "tags": ["Electron", "React", "TypeScript", "Vite", "SQLite", "Node.js"],
+  "description": "Offline-first desktop Restaurant Point of Sale and Management System with local SQLite persistence, table management, split billing, and thermal receipt printing.",
+  "githubUrl": "https://github.com/sulav789/Restaurant-POS-and-Management-System",
+  "image": "/projects/restaurant-pos/thumbnail.png",
+  "showcaseVideo": "/projects/restaurant-pos/placeholder.mp4"
+}

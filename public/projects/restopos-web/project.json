@@ -1,0 +1,10 @@
+{
+  "title": "RestoPOS Web",
+  "repoName": "restoposweb",
+  "tags": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+  "description": "Official product and documentation website for the offline-first Restaurant POS & Management System desktop application.",
+  "githubUrl": "https://github.com/sulav789/restoposweb",
+  "previewUrl": "https://restoposweb.vercel.app/",
+  "image": "/projects/restopos-web/thumbnail.png",
+  "showcaseVideo": "/projects/restopos-web/placeholder.mp4"
+}

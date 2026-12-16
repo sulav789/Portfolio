@@ -1,0 +1,9 @@
+{
+  "title": "Smart Hair App",
+  "repoName": "Smart-Hair-App",
+  "tags": ["Python", "Flask", "OpenCV", "SQLite"],
+  "description": "Local-first Flask and OpenCV webcam screening application estimating hair boundaries with traditional computer vision and SQLite storage.",
+  "githubUrl": "https://github.com/sulav789/Smart-Hair-App",
+  "image": "/projects/smart-hair-app/thumbnail.png",
+  "showcaseVideo": "/projects/smart-hair-app/placeholder.mp4"
+}

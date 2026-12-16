@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Portrait placeholder for Sulav Thakur">
+  <defs>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <pattern id="avatarGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#ffffff" fill-opacity="0.08" />
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#avatarGrad)" />
+  <rect width="400" height="400" fill="url(#avatarGrid)" />
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5" stroke-dasharray="6 6" />
+  <text x="200" y="206" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="88" letter-spacing="4" fill="#ffffff" fill-opacity="0.9">ST</text>
+  <text x="200" y="260" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="14" letter-spacing="3" fill="#a1a1aa">PHOTO PLACEHOLDER</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Sulav Thakur — Developer &amp; Creative Technologist">
+  <defs>
+    <linearGradient id="ogBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <pattern id="ogDots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.2" fill="#ffffff" fill-opacity="0.1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)" />
+  <rect width="1200" height="630" fill="url(#ogDots)" />
+  <rect x="48" y="48" width="1104" height="534" rx="40" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
+  <text x="108" y="180" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="22" letter-spacing="6" fill="#a1a1aa">KATHMANDU, NEPAL</text>
+  <text x="108" y="290" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="84" letter-spacing="2" fill="#ffffff">SULAV THAKUR</text>
+  <text x="108" y="360" font-family="system-ui, -apple-system, sans-serif" font-weight="500" font-size="34" fill="#d4d4d8">Developer &amp; Creative Technologist</text>
+  <text x="108" y="490" font-family="monospace" font-size="22" fill="#a1a1aa">github.com/sulav789</text>
+</svg>

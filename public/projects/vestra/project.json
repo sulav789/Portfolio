@@ -1,0 +1,9 @@
+{
+  "title": "VESTRA",
+  "repoName": "VESTRA-Your-Wardrobe.-Your-World-Prototype-",
+  "tags": ["Kotlin", "Android Studio", "SQLite"],
+  "description": "Offline native Android digital wardrobe and 2D virtual dressing studio built with Kotlin, Jetpack Compose, Material 3, and Room.",
+  "githubUrl": "https://github.com/sulav789/VESTRA-Your-Wardrobe.-Your-World-Prototype-",
+  "image": "/projects/vestra/thumbnail.png",
+  "showcaseVideo": "/projects/vestra/placeholder.mp4"
+}
